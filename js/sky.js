@@ -2,10 +2,10 @@
 "use strict";
 var SPAN=4*3600*1000,EPOCH=Date.UTC(2026,10,13);
 var CLASSES=[
- {name:"Faint",color:"#6ea8ff",bonus:"25,000",supply:"1,666",bag:48},
- {name:"Radiant",color:"#c8ff1e",bonus:"100,000",supply:"999",bag:28},
- {name:"Supernova",color:"#ff4fd8",bonus:"250,000",supply:"555",bag:16},
- {name:"Singularity",color:"#ffc21e",bonus:"1,000,000",supply:"113",bag:4}
+ {name:"Faint",color:"#6ea8ff",bonus:"2,500",supply:"1,666",bag:48},
+ {name:"Radiant",color:"#c8ff1e",bonus:"10,000",supply:"999",bag:28},
+ {name:"Supernova",color:"#ff4fd8",bonus:"25,000",supply:"555",bag:16},
+ {name:"Singularity",color:"#ffc21e",bonus:"100,000",supply:"113",bag:4}
 ];
 function cycleAt(offset){
  var start=Math.floor(Date.now()/SPAN)*SPAN+(offset||0)*SPAN;
@@ -265,7 +265,7 @@ document.querySelectorAll("[data-checker]").forEach(function(form){
   out.innerHTML=
    "<div class='chkhead'><span>PREVIEW RESULT</span><b>"+addr.slice(0,8)+"…"+addr.slice(-6)+"</b></div>"+
    "<div class='chkgrid'>"+
-   "<div><span>Whitelist</span><b>Unpublished</b><p>Allowlist publishes before mint. No seat is promised here.</p></div>"+
+   "<div><span>Whitelist</span><b>$NOVA holders</b><p>Whitelist follows $NOVA holdings at Orynth launch. No seat is promised here.</p></div>"+
    "<div><span>Preview star class</span><b style='color:"+c.color+"'>"+c.name+"</b><p>Deterministic preview from wallet hash. Mint assigns a real class.</p></div>"+
    "<div><span>Bonus if minted</span><b>"+c.bonus+" $NOVA</b><p>One claim per supernova after sold out.</p></div>"+
    "<div><span>Sky position</span><b>"+(x*360).toFixed(1)+"° / "+(y*180-90).toFixed(1)+"°</b><p>Priority score preview "+score+" / 100.</p></div>"+
