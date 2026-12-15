@@ -3,6 +3,7 @@ Premint supernova observatory on Robinhood Chain. Preview sky simulation today, 
 Website: https://agentnova.fun
 X: https://x.com/AgentnovaRH
 Launchpad profile: https://orynth.dev/projects/agentnova
+OpenSea profile: https://opensea.io/AgentNova (official profile live; collection and mint not open yet)
 ## Facts
 - Chain: Robinhood Chain
 - Collection: 3,333 supernovae. Faint 1,666, Radiant 999, Supernova 555, Singularity 113.
