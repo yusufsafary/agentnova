@@ -523,3 +523,35 @@ section[id]{scroll-margin-top:92px}
   padding-right:max(18px,calc((100vw - 1180px)/2 + 18px))}
 }
 @media(prefers-reduced-motion:reduce){.menupanel{animation:none}}
+
+/* ---- v13: Orynth profile button, super professional polish ---- */
+.btn{gap:10px;min-height:52px}
+.btn.ory{background:var(--ink);color:var(--plate);box-shadow:5px 5px 0 var(--verm)}
+.btn.ory i{width:9px;height:9px;background:var(--lime);transform:rotate(45deg);flex:none;
+ transition:transform .3s cubic-bezier(.22,1,.36,1)}
+@media(hover:hover){.btn.ory:hover{color:#fff}.btn.ory:hover i{transform:rotate(225deg) scale(1.15)}}
+.orynote{display:flex;align-items:center;gap:9px;margin-top:16px;
+ font-family:Mono;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+.orynote i{width:8px;height:8px;background:var(--lime);border:1px solid var(--rule);
+ transform:rotate(45deg);flex:none}
+h1,h2{text-wrap:balance}
+.lede,.sechead p,.note{text-wrap:pretty}
+.stats b,.herodata b{font-variant-numeric:tabular-nums}
+.mplinks{display:inline-flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+.platefig:before,.platefig:after{content:"";position:absolute;width:18px;height:18px;z-index:3;pointer-events:none}
+.platefig:before{top:-7px;left:-7px;border-top:3px solid var(--lime);border-left:3px solid var(--lime)}
+.platefig:after{bottom:-7px;right:-7px;border-bottom:3px solid var(--lime);border-right:3px solid var(--lime)}
+.doc a,.legal a{color:var(--verm);text-decoration:underline;text-underline-offset:3px;
+ text-decoration-thickness:1px}
+@media(max-width:560px){
+ .ctas{gap:10px}
+ .ctas .btn{flex:1 1 auto;padding-left:16px;padding-right:16px}
+ .orynote{letter-spacing:.11em}
+}
+@media(max-width:560px){.catalog span:nth-child(2){display:none}}
+@media(min-width:1024px){
+ .hero{padding-top:26px}
+ h1{font-size:clamp(64px,10.8vw,122px)}
+ .lede{margin-top:2px}
+ .ctas{margin-top:26px}
+}
