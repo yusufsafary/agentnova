@@ -1,5 +1,5 @@
 # AgentNova
-Supernova observatory on Robinhood Chain. Living star map, four hour Cycles, 3,333 supernova NFTs, $NOVA launching on Orynth, holder chat over XMTP.
+Premint supernova observatory on Robinhood Chain. Preview sky simulation today, 3,333 planned supernova NFTs, $NOVA launch follows Orynth approval, holder chat planned over XMTP. No contract, mint, token, pool, claim or holder room is live yet.
 Website: https://agentnova.fun
 X: https://x.com/AgentnovaRH
 Launchpad profile: https://orynth.dev/projects/agentnova
@@ -7,11 +7,11 @@ Launchpad profile: https://orynth.dev/projects/agentnova
 - Chain: Robinhood Chain
 - Collection: 3,333 supernovae. Faint 1,666, Radiant 999, Supernova 555, Singularity 113.
 - Mint: OpenSea only, mint soon, after $NOVA launch on Orynth. Whitelist free for $NOVA token holders, one per wallet. Public $18, maximum five per wallet. Royalty 10%.
-- Cycle: seals every four hours UTC at 00:00, 04:00, 08:00, 12:00, 16:00, 20:00. Verdicts Faint, Radiant, Supernova, Singularity.
+- Planned Cycle: will seal every four hours UTC at 00:00, 04:00, 08:00, 12:00, 16:00, 20:00 after mint opens. Current Cycles, countdown, gathering, verdicts, archive and registry are preview simulation only.
 - Bonus after sold out: Faint 2,500, Radiant 10,000, Supernova 25,000, Singularity 100,000 $NOVA, one claim per supernova. Full bonus pool 39,330,000 $NOVA, equal to 3.933% of supply.
 - Token: $NOVA launches through Orynth after listing approval. Supply fixed at 1,000,000,000 on Robinhood Chain under Orynth rules. No official pool yet.
-- Holder room: XMTP encrypted chat gated by live holdings.
-- Product pages: /sky interactive observatory with class filters and archive skies, /cycles sealed Cycle archive, /registry searchable preview star registry, wallet checker on homepage. Preview stars and preview participation are simulation until mint opens; clock and countdowns run real UTC.
+- Holder room: planned XMTP encrypted chat gated by holdings after mint and token launch. Not open yet; homepage chat is a mock preview.
+- Product pages: /sky preview observatory simulation with class filters and preview archive skies, /cycles preview Cycle archive simulation, /registry searchable simulated star registry, wallet checker preview on homepage.
 ## Pages
 - https://agentnova.fun/sky
 - https://agentnova.fun/cycles

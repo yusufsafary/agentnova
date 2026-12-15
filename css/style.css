@@ -417,7 +417,7 @@ footer:before{content:"AGENTNOVA";position:absolute;left:50%;bottom:-.32em;trans
  section[id]:before{position:absolute;left:-30px;top:76px;writing-mode:vertical-rl;
   transform:rotate(180deg);font-family:Mono;font-size:9px;letter-spacing:.34em;
   text-transform:uppercase;color:var(--mut)}
- #sky:before{content:"Fig. 01 · Live Sky"}
+ #sky:before{content:"Fig. 01 · Preview Sky"}
  #cycle:before{content:"Fig. 02 · Cycle"}
  #checker:before{content:"Fig. 03 · Checker"}
  #mint:before{content:"Fig. 04 · Mint"}
@@ -555,3 +555,51 @@ h1,h2{text-wrap:balance}
  .lede{margin-top:2px}
  .ctas{margin-top:26px}
 }
+
+/* ---- v14: premint honesty, status ledger, simulation labels ---- */
+.statusbar{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;
+ background:var(--ink);color:#e9dec6;padding:9px 18px;
+ font-family:Mono;font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+ border-top:1px solid var(--rule)}
+.statusbar b{background:var(--lime);color:var(--ink);padding:3px 8px;letter-spacing:.2em}
+.statusbar span{display:inline-flex;align-items:center;gap:18px}
+.statusbar span:before{content:"◆";color:var(--lime);font-size:7px}
+@media(min-width:1080px){.statusbar{padding-left:max(18px,calc((100vw - 1180px)/2 + 18px));
+ padding-right:max(18px,calc((100vw - 1180px)/2 + 18px))}}
+.simnote,.statusnote{margin-top:16px;border:1px solid var(--rule);border-left:6px solid var(--verm);
+ background:var(--plate);padding:13px 16px;font-size:14.5px;line-height:1.6;color:var(--ink2);
+ box-shadow:5px 5px 0 #211a1014;text-wrap:pretty}
+.simnote b,.statusnote b{color:var(--verm);font-family:Mono;font-size:11px;
+ letter-spacing:.16em;text-transform:uppercase}
+.statusnote{margin:22px 0 6px;max-width:760px}
+.modebadge{background:var(--verm);color:#fff7e8;border:1px solid #f1e9d655;
+ padding:6px 10px;font-weight:700}
+.modebadge.arch{background:var(--ink);color:var(--lime)}
+.herodata{border-top:3px double var(--rule)}
+.herodata div:first-child b{color:var(--verm)}
+.board{outline:1px solid var(--hair);outline-offset:5px}
+.sechead span{display:inline-block;border:1px solid var(--verm);padding:5px 9px;
+ background:#a83a1c0d}
+.doc h2{margin-top:34px}
+.doc .lede{margin-bottom:8px}
+.chkhead span{color:var(--verm)}
+@media(max-width:560px){
+ .statusbar{gap:5px 12px;padding:8px 14px;font-size:9px;letter-spacing:.1em}
+ .statusbar span{gap:12px}
+ .simnote,.statusnote{font-size:13.5px;padding:12px 14px}
+ .modebadge{top:52px;left:14px;font-size:9px;letter-spacing:.12em;max-width:calc(100% - 28px)}
+}
+.nav{flex-wrap:wrap}
+.statusbar{flex:1 1 100%;order:99;margin:12px -18px -12px}
+@media(min-width:1080px){.statusbar{margin-left:calc(-1 * max(18px,calc((100vw - 1180px)/2 + 18px)));
+ margin-right:calc(-1 * max(18px,calc((100vw - 1180px)/2 + 18px)))}}
+.table b,.table span,.doc p,.doc h1,.doc h2{overflow-wrap:anywhere}
+.table div{min-width:0}
+
+section[id]{scroll-margin-top:164px}
+.modebadge{top:94px}
+@media(min-width:1080px){section[id]{scroll-margin-top:132px}}
+@media(max-width:560px){.modebadge{top:88px}}
+.skyhud{max-width:47%}
+.skyhud.tr{text-align:right}
+@media(max-width:1023px){section[id]:before{display:none}}

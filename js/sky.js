@@ -98,7 +98,7 @@ function tickRing(ctx,cx,cy,r,color,ticks,longEvery){
  ctx.restore();
 }
 
-/* ---------- live clock, board, verdict ---------- */
+/* ---------- preview clock, board, simulated verdict ---------- */
 function tick(){
  var c=cycleAt(0),now=new Date();
  var stats=cycleStats(c.no);
@@ -120,8 +120,8 @@ function tick(){
   strip.dataset.done=String(c.no);strip.innerHTML="";
   for(var k=1;k<=4;k++){var s=cycleStats(c.no-k),a=document.createElement("a");
    a.href="/cycles?cycle="+(c.no-k);a.className="sealchip";
-   a.innerHTML="<small>CYCLE "+s.no+"</small><b style='color:"+CLASSES[s.verdict].color+"'>"+
-    CLASSES[s.verdict].name+"</b><span>"+s.count+" preview stars</span>";
+   a.innerHTML="<small>PREVIEW CYCLE "+s.no+" · SIMULATION</small><b style='color:"+CLASSES[s.verdict].color+"'>"+
+    CLASSES[s.verdict].name+"</b><span>"+s.count+" simulated stars</span>";
    strip.appendChild(a);}
  }
 }
@@ -151,9 +151,9 @@ Sky.prototype.syncUI=function(){
  var root=this.cv.closest("[data-sky-ui]")||document;
  var self=this;
  root.querySelectorAll("[data-sky-cycle-label]").forEach(function(e){
-  e.textContent="CYCLE "+self.cycle.no});
+  e.textContent="PREVIEW CYCLE "+self.cycle.no+" · SIMULATION"});
  root.querySelectorAll("[data-sky-mode]").forEach(function(e){
-  e.textContent=self.offset===0?"LIVE SKY":"ARCHIVE SKY";
+  e.textContent=self.offset===0?"PREVIEW SKY · SIMULATION":"ARCHIVE PREVIEW · SIMULATION";
   e.classList.toggle("arch",self.offset!==0)});
  root.querySelectorAll("[data-sky-live]").forEach(function(e){
   e.disabled=self.offset===0});
@@ -346,11 +346,11 @@ document.querySelectorAll("[data-checker]").forEach(function(form){
   var x=.14+R()*.72,y=.16+R()*.62,score=40+Math.floor(R()*60);
   out.style.setProperty("--cls",c.color);
   out.innerHTML=
-   "<div class='chkhead'><span>PREVIEW RESULT</span><b>"+addr.slice(0,8)+"…"+addr.slice(-6)+"</b></div>"+
+   "<div class='chkhead'><span>PREVIEW RESULT · SIMULATION, NO SEAT PROMISED</span><b>"+addr.slice(0,8)+"…"+addr.slice(-6)+"</b></div>"+
    "<div class='chkgrid'>"+
-   "<div><span>Whitelist</span><b>$NOVA holders</b><p>Whitelist follows $NOVA holdings at Orynth launch. No seat is promised here.</p></div>"+
-   "<div><span>Preview star class</span><b style='color:"+c.color+"'>"+c.name+"</b><p>Deterministic preview from wallet hash. Mint assigns a real class.</p></div>"+
-   "<div><span>Bonus if minted</span><b>"+c.bonus+" $NOVA</b><p>One claim per supernova after sold out.</p></div>"+
+   "<div><span>Planned whitelist</span><b>$NOVA holders after launch</b><p>Whitelist will follow $NOVA holdings at Orynth launch. Token has not launched. No seat is promised here.</p></div>"+
+   "<div><span>Preview star class</span><b style='color:"+c.color+"'>"+c.name+"</b><p>Deterministic simulation from wallet hash. Planned mint will assign a real class.</p></div>"+
+   "<div><span>Planned bonus if minted</span><b>"+c.bonus+" $NOVA</b><p>Planned one claim per supernova after sold out and pool funding.</p></div>"+
    "<div><span>Sky position</span><b>"+(x*360).toFixed(1)+"° / "+(y*180-90).toFixed(1)+"°</b><p>Priority score preview "+score+" / 100.</p></div>"+
    "</div>";
   out.classList.add("show");
@@ -370,18 +370,18 @@ if(arch){
   var s=cycleStats(no),c=CLASSES[s.verdict];
   var d=s.seal;
   detail.style.setProperty("--cls",c.color);
-  detail.innerHTML="<div class='archhead'><div><small>SEALED CYCLE</small>"+
-   "<h3>Cycle "+no+"</h3></div><b style='color:"+c.color+"'>"+c.name+"</b></div>"+
+  detail.innerHTML="<div class='archhead'><div><small>PREVIEW SEALED CYCLE · SIMULATION</small>"+
+   "<h3>Preview Cycle "+no+"</h3></div><b style='color:"+c.color+"'>"+c.name+"</b></div>"+
    "<canvas class='archsky' width='720' height='300' aria-label='Cycle "+no+" preview sky'></canvas>"+
    "<div class='chkgrid'>"+
-   "<div><span>Sealed</span><b>"+pad(d.getUTCDate())+" "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][d.getUTCMonth()]+" "+pad(d.getUTCHours())+":00 UTC</b></div>"+
-   "<div><span>Preview stars</span><b>"+s.count+"</b></div>"+
-   "<div><span>Verdict</span><b style='color:"+c.color+"'>"+c.name+"</b></div>"+
-   "<div><span>Glow index</span><b>"+s.glow+"</b></div></div>"+
+   "<div><span>Simulated seal</span><b>"+pad(d.getUTCDate())+" "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][d.getUTCMonth()]+" "+pad(d.getUTCHours())+":00 UTC</b></div>"+
+   "<div><span>Simulated stars</span><b>"+s.count+"</b></div>"+
+   "<div><span>Simulated verdict</span><b style='color:"+c.color+"'>"+c.name+"</b></div>"+
+   "<div><span>Simulated glow index</span><b>"+s.glow+"</b></div></div>"+
    "<div class='archnav'><button type='button' data-arch-go='"+(no-1)+"'>← Cycle "+(no-1)+"</button>"+
-   "<a href='/sky?cycle="+no+"'>Open in Observatory</a>"+
-   (no<cur-1?"<button type='button' data-arch-go='"+(no+1)+"'>Cycle "+(no+1)+" →</button>":"<span>Latest sealed</span>")+"</div>"+
-   "<p class='note'>Preview archive. Onchain archive begins at mint, with real holder stars.</p>";
+   "<a href='/sky?cycle="+no+"'>Open preview in Observatory</a>"+
+   (no<cur-1?"<button type='button' data-arch-go='"+(no+1)+"'>Cycle "+(no+1)+" →</button>":"<span>Latest preview sealed</span>")+"</div>"+
+   "<p class='note'><b>Preview simulation.</b> Onchain archive will begin at mint, with real holder stars.</p>";
   var cv=detail.querySelector(".archsky"),ctx=cv.getContext("2d");
   var w=cv.width,h=cv.height;
   plateGround(ctx,w,h);graticule(ctx,w,h,60,false);
@@ -404,8 +404,8 @@ if(arch){
    var b=document.createElement("button");b.type="button";
    b.className="archcard";b.dataset.no=no;
    b.style.setProperty("--cls",c.color);
-   b.innerHTML="<small>CYCLE "+no+"</small><b style='color:"+c.color+"'>"+c.name+"</b>"+
-    "<span>"+s.count+" preview stars</span>";
+   b.innerHTML="<small>PREVIEW CYCLE "+no+" · SIMULATION</small><b style='color:"+c.color+"'>"+c.name+"</b>"+
+    "<span>"+s.count+" simulated stars</span>";
    b.addEventListener("click",function(){showCycle(no)});
    arch.appendChild(b);})(cur-k);
  }
@@ -440,13 +440,13 @@ if(reg){
    if(!query)return true;
    var hay=(CLASSES[s.cls].name+" #"+s.serial+" "+s.holder).toLowerCase();
    return hay.indexOf(query)>=0;});
-  count.textContent=rows.length+" preview stars · Cycle "+cycleAt(0).no;
+  count.textContent=rows.length+" simulated preview stars · Preview Cycle "+cycleAt(0).no+" · premint simulation";
   list.innerHTML=rows.slice(0,60).map(function(s){
    var c=CLASSES[s.cls];
    return "<a class='regrow' href='/sky' style='--cls:"+c.color+"'>"+
     "<i></i><div><b>"+c.name+" #"+String(s.serial).padStart(3,"0")+"</b>"+
     "<span>"+s.holder.slice(0,10)+"…"+s.holder.slice(-6)+"</span></div>"+
-    "<div class='regright'><b>"+c.bonus+" $NOVA</b><span>Orbit "+s.orbit+" · mag "+s.mag+"</span></div></a>";
+    "<div class='regright'><b>Planned bonus "+c.bonus+" $NOVA</b><span>Orbit "+s.orbit+" · mag "+s.mag+"</span></div></a>";
   }).join("")||"<p class='note'>No preview star matches. Try a class name, serial or address fragment.</p>";
  }
  reg.querySelectorAll("[data-reg-filter]").forEach(function(b){
