@@ -622,4 +622,48 @@ if("IntersectionObserver" in window&&!reduced){
  },{threshold:.12});
  document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
 }else{document.querySelectorAll(".rv").forEach(function(e){e.classList.add("in")})}
+
+/* ---------- nav menu, active page, scrollspy ---------- */
+var menuBtn=document.querySelector(".menubtn"),menuPanel=document.getElementById("menupanel");
+function setMenu(open){
+ if(!menuBtn||!menuPanel)return;
+ menuBtn.setAttribute("aria-expanded",open?"true":"false");
+ menuBtn.setAttribute("aria-label",open?"Close menu":"Open menu");
+ menuBtn.querySelector("span").textContent=open?"Close":"Menu";
+ menuPanel.hidden=!open;
+ document.documentElement.classList.toggle("menuopen",open);
+}
+if(menuBtn&&menuPanel){
+ menuBtn.addEventListener("click",function(){
+  setMenu(menuBtn.getAttribute("aria-expanded")!=="true");});
+ menuPanel.querySelectorAll("a").forEach(function(a){
+  a.addEventListener("click",function(){setMenu(false)});});
+ document.addEventListener("click",function(e){
+  if(menuPanel.hidden)return;
+  if(!e.target.closest(".nav"))setMenu(false);});
+ document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"&&!menuPanel.hidden){setMenu(false);menuBtn.focus();}});
+ addEventListener("resize",function(){if(innerWidth>=1080)setMenu(false)},{passive:true});
+}
+var navLinks=document.querySelectorAll("[data-nav]");
+function markNav(key){
+ navLinks.forEach(function(a){
+  var on=a.getAttribute("data-nav")===key;
+  a.classList.toggle("on",on);
+  if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
+}
+var pathNow=location.pathname.replace(/\.html$/,"").replace(/\/index$/,"/").replace(/\/+$/,"")||"/";
+if(pathNow!=="/"){markNav(pathNow);}
+else{
+ if(location.hash)markNav(location.hash);
+ if("IntersectionObserver" in window){
+  var spyMap={sky:"/sky",checker:"#checker",mint:"#mint",token:"#token"};
+  var spy=new IntersectionObserver(function(en){
+   en.forEach(function(e){
+    if(e.isIntersecting&&spyMap[e.target.id])markNav(spyMap[e.target.id]);});
+  },{rootMargin:"-38% 0px -55% 0px"});
+  Object.keys(spyMap).forEach(function(id){
+   var el=document.getElementById(id);if(el)spy.observe(el);});
+ }
+}
 })();
