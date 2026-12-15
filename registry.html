@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentNova Star Registry</title><meta name="description" content="Search AgentNova preview stars by class, serial or address fragment. Checker for wallet preview stars.">
+<meta property="og:title" content="AgentNova Star Registry"><meta property="og:description" content="Search AgentNova preview stars by class, serial or address fragment. Checker for wallet preview stars.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://agentnova.fun/">
+<link rel="icon" href="img/logo.svg?v=4"><link rel="stylesheet" href="css/style.css?v=4">
+</head><body>
+<header class="nav"><a class="brand" href="/"><img src="img/logo.svg?v=4" width="34" height="34" alt="AgentNova logo"><span>AGENT<em>NOVA</em></span></a>
+<nav class="links"><a href="/sky">Sky</a><a href="/cycles">Cycles</a><a href="/registry">Registry</a><a href="/#checker">Checker</a><a href="/#mint">Mint</a><a href="/tokenomics">Tokenomics</a></nav>
+<a class="navcta" href="/#mint">Mint Soon</a></header>
+
+<main>
+<section class="hero" style="padding-bottom:10px">
+<div class="kick"><i></i>STAR REGISTRY · PREVIEW</div>
+<h1>Star<br><em>registry.</em></h1>
+<p class="lede">Search preview stars gathering in a current Cycle by class, serial or address fragment. Registry switches to real holder stars after mint opens, verified against Robinhood Chain holdings.</p>
+</section>
+<section style="padding-top:14px" data-registry>
+<div class="chiprow" role="group" aria-label="Registry class filter">
+<button type="button" class="chip on" data-reg-filter="-1">All classes</button>
+<button type="button" class="chip" data-reg-filter="0" style="--c:#6ea8ff"><i></i>Faint</button>
+<button type="button" class="chip" data-reg-filter="1" style="--c:#c8ff1e"><i></i>Radiant</button>
+<button type="button" class="chip" data-reg-filter="2" style="--c:#ff4fd8"><i></i>Supernova</button>
+<button type="button" class="chip" data-reg-filter="3" style="--c:#ffc21e"><i></i>Singularity</button>
+</div>
+<input class="regsearch" type="search" data-reg-search placeholder="Search class, serial or 0x fragment…" aria-label="Search preview stars">
+<div class="regcount" data-reg-count>···</div>
+<div class="reglist" data-reg-list></div>
+<p class="note">Preview registry. Addresses shown are deterministic simulation, never real holders. Real registry begins at mint.</p>
+</section>
+<section id="checker" class="band">
+<div class="sechead"><span>CHECKER</span><h2>Check a<br><em>wallet.</em></h2>
+<p>Paste a wallet address for a preview star class, bonus ladder and sky position. Allowlist stays unpublished until mint, so no seat is promised.</p></div>
+<form class="checker" data-checker data-scroll="no">
+<div class="checkrow"><input type="text" autocomplete="off" spellcheck="false" placeholder="0x… wallet address" aria-label="Wallet address">
+<button type="submit">Check wallet</button></div>
+<div class="chkout" data-check-out aria-live="polite"></div>
+</form>
+<div class="productlinks">
+<a href="/sky"><small>OBSERVATORY</small><b>Live Sky</b><span>See catalogued stars in place, on a living map.</span></a>
+<a href="/cycles"><small>ARCHIVE</small><b>Cycle Archive</b><span>Sealed skies and verdict history, cycle by cycle.</span></a>
+<a href="/#mint"><small>MINT</small><b>Mint Soon</b><span>Claim a permanent star. Whitelist free, public $0.90.</span></a>
+</div>
+</section>
+</main>
+<footer><div class="foot">
+<div class="fbrand"><img src="img/logo.svg?v=4" width="44" height="44" alt="AgentNova logo"><b>AGENT<em>NOVA</em></b>
+<p>Supernova observatory on Robinhood Chain. A living star map, sealed every four hours.</p>
+<span class="flive"><i></i>SKY OPEN · CYCLE <b data-cycle>···</b></span></div>
+<div><h4>Project</h4><a href="/sky">Live Sky</a><a href="/cycles">Cycle Archive</a><a href="/registry">Registry</a><a href="/#checker">Checker</a><a href="/#mint">Mint</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a><a href="/swap">Swap</a></div>
+<div><h4>Legal</h4><a href="/about">About</a><a href="/terms">Terms of Use</a><a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a><a href="https://x.com/agentnovafun" target="_blank" rel="noopener">X · @agentnovafun</a></div>
+<div><h4>Contracts</h4><span class="soon">NFT contract · soon</span><span class="soon">$NOVA via Orynth · soon</span><span class="soon">Claim contract · soon</span><a href="https://opensea.io" target="_blank" rel="noopener">OpenSea</a><a href="https://www.orynth.dev" target="_blank" rel="noopener">Orynth</a></div>
+</div><div class="legal"><span>AGENTNOVA.FUN</span><span>ROBINHOOD CHAIN</span><span>EST. 2026</span></div></footer>
+<script src="js/sky.js?v=4"></script></body></html>

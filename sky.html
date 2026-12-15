@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentNova Observatory · Live Sky</title><meta name="description" content="Interactive supernova star map on Robinhood Chain. Tap stars, filter classes, explore archive skies.">
+<meta property="og:title" content="AgentNova Observatory · Live Sky"><meta property="og:description" content="Interactive supernova star map on Robinhood Chain. Tap stars, filter classes, explore archive skies.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://agentnova.fun/">
+<link rel="icon" href="img/logo.svg?v=4"><link rel="stylesheet" href="css/style.css?v=4">
+</head><body>
+<header class="nav"><a class="brand" href="/"><img src="img/logo.svg?v=4" width="34" height="34" alt="AgentNova logo"><span>AGENT<em>NOVA</em></span></a>
+<nav class="links"><a href="/sky">Sky</a><a href="/cycles">Cycles</a><a href="/registry">Registry</a><a href="/#checker">Checker</a><a href="/#mint">Mint</a><a href="/tokenomics">Tokenomics</a></nav>
+<a class="navcta" href="/#mint">Mint Soon</a></header>
+
+<main>
+<section class="hero" style="padding-bottom:10px">
+<div class="kick"><i></i>OBSERVATORY · LIVE SKY</div>
+<h1>Touch<br><em>a star.</em></h1>
+<p class="lede">Interactive supernova map for Robinhood Chain. Tap bright stars for preview star cards, filter by class, step backward into archive skies, or plot a wallet preview star with Checker.</p>
+</section>
+<section style="padding-top:18px">
+<div data-sky-ui>
+<div class="skyframe tall"><canvas id="skyCanvas" data-sky aria-label="Interactive procedural supernova star map. Tap a bright star for a preview star card."></canvas>
+<div class="modebadge" data-sky-mode>LIVE SKY</div>
+<div class="skyhud tl">AGENTNOVA SKY<br><b data-sky-cycle-label>CYCLE ···</b></div>
+<div class="skyhud tr">SEAL IN<br><b data-countdown>··:··:··</b></div>
+<div class="skyhud bl"><span class="dot gold"></span>SINGULARITY <span class="dot pink"></span>SUPERNOVA <span class="dot lime"></span>RADIANT</div>
+<div class="skyhud br">UTC <b data-clock>··:··:··</b></div>
+<div class="cross c1"></div><div class="cross c2"></div><div class="cross c3"></div>
+</div>
+<div class="chiprow" role="group" aria-label="Star class filter">
+<button type="button" class="chip on" data-filter="-1">All stars</button>
+<button type="button" class="chip" data-filter="0" style="--c:#6ea8ff"><i></i>Faint</button>
+<button type="button" class="chip" data-filter="1" style="--c:#c8ff1e"><i></i>Radiant</button>
+<button type="button" class="chip" data-filter="2" style="--c:#ff4fd8"><i></i>Supernova</button>
+<button type="button" class="chip" data-filter="3" style="--c:#ffc21e"><i></i>Singularity</button>
+<button type="button" class="chip" data-sky-random>Random star</button>
+</div>
+<div class="chiprow" role="group" aria-label="Archive sky controls">
+<button type="button" class="chip" data-sky-prev>← Older sky</button>
+<button type="button" class="chip" data-sky-next>Newer sky →</button>
+<button type="button" class="chip" data-sky-live>Back to live</button>
+<a class="chip" href="/cycles">Cycle Archive</a>
+<a class="chip" href="/registry">Star Registry</a>
+</div>
+<article class="stardetail" data-star-detail aria-live="polite">
+<div class="sdhead"><i></i><div><small data-d-class>PREVIEW STAR</small><h3 data-d-name>Star</h3></div>
+<button type="button" class="sdclose" data-star-close aria-label="Close star card">×</button></div>
+<div class="sdgrid">
+<div><span>Preview holder</span><b data-d-holder>0x…</b></div>
+<div><span>Magnitude</span><b data-d-mag>0.00</b></div>
+<div><span>Bonus after sold out</span><b data-d-bonus>0 $NOVA</b></div>
+<div><span>Appears in</span><b data-d-cycle>Cycle</b></div>
+</div><p class="note">Preview star card. Real holder stars replace preview stars after mint opens, at permanent positions tied to token ID.</p></article>
+</div>
+<div class="verdictbar"><span data-v="0">FAINT</span><span data-v="1">RADIANT</span><span data-v="2">SUPERNOVA</span><span data-v="3">SINGULARITY</span><i data-progress></i></div>
+<p class="note">Preview stars: <b data-participants>···</b> gathering · projected verdict <b data-verdict-now>···</b> · seals <span data-seal-time>··:00 UTC</span>. Participation shows preview simulation until mint opens. Clock runs real UTC.</p>
+</section>
+<section id="checker" class="band">
+<div class="sechead"><span>CHECKER</span><h2>Plot a<br><em>wallet star.</em></h2>
+<p>Paste a wallet address and watch a preview star ignite on Live Sky. Class and position derive from wallet hash, so a given wallet always previews an identical star. Allowlist stays unpublished until mint.</p></div>
+<form class="checker" data-checker>
+<div class="checkrow"><input type="text" autocomplete="off" spellcheck="false" placeholder="0x… wallet address" aria-label="Wallet address">
+<button type="submit">Plot my star</button></div>
+<div class="chkout" data-check-out aria-live="polite"></div>
+</form></section>
+</main>
+<footer><div class="foot">
+<div class="fbrand"><img src="img/logo.svg?v=4" width="44" height="44" alt="AgentNova logo"><b>AGENT<em>NOVA</em></b>
+<p>Supernova observatory on Robinhood Chain. A living star map, sealed every four hours.</p>
+<span class="flive"><i></i>SKY OPEN · CYCLE <b data-cycle>···</b></span></div>
+<div><h4>Project</h4><a href="/sky">Live Sky</a><a href="/cycles">Cycle Archive</a><a href="/registry">Registry</a><a href="/#checker">Checker</a><a href="/#mint">Mint</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a><a href="/swap">Swap</a></div>
+<div><h4>Legal</h4><a href="/about">About</a><a href="/terms">Terms of Use</a><a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a><a href="https://x.com/agentnovafun" target="_blank" rel="noopener">X · @agentnovafun</a></div>
+<div><h4>Contracts</h4><span class="soon">NFT contract · soon</span><span class="soon">$NOVA via Orynth · soon</span><span class="soon">Claim contract · soon</span><a href="https://opensea.io" target="_blank" rel="noopener">OpenSea</a><a href="https://www.orynth.dev" target="_blank" rel="noopener">Orynth</a></div>
+</div><div class="legal"><span>AGENTNOVA.FUN</span><span>ROBINHOOD CHAIN</span><span>EST. 2026</span></div></footer>
+<script src="js/sky.js?v=4"></script></body></html>

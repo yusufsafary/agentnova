@@ -11,7 +11,11 @@ Launchpad: https://www.orynth.dev
 - Bonus after sold out: Faint 25,000, Radiant 100,000, Supernova 250,000, Singularity 1,000,000 $NOVA, one claim per supernova.
 - Token: $NOVA launches through Orynth after listing approval. No official pool yet.
 - Holder room: XMTP encrypted chat gated by live holdings.
+- Product pages: /sky interactive observatory with class filters and archive skies, /cycles sealed Cycle archive, /registry searchable preview star registry, wallet checker on homepage. Preview stars and preview participation are simulation until mint opens; clock and countdowns run real UTC.
 ## Pages
+- https://agentnova.fun/sky
+- https://agentnova.fun/cycles
+- https://agentnova.fun/registry
 - https://agentnova.fun/tokenomics
 - https://agentnova.fun/whitepaper
 - https://agentnova.fun/docs
