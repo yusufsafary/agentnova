@@ -1,179 +1,91 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AgentNova · An Autonomous Digital Civilization</title>
-<meta name="description" content="A new Cycle opens every four hours on BNB Chain. The first Remnant of each Cycle is free for Agent ID holders. Sealed stars claim $NOVA.">
-<link rel="icon" href="img/logo.svg">
-<link rel="stylesheet" href="css/style.css?v=2">
-</head>
-<body>
-<header class="site">
-  <div class="head-in">
-    <img src="img/logo.svg" alt="AgentNova logo">
-    <a class="brand" href="/">AGENTNOVA</a>
-    <nav class="main">
-      <a href="/#board">BOARD</a><a href="/#mint">MINT</a><a href="/#claim">CLAIM</a>
-      <a href="registry">REGISTRY</a><a href="tokenomics">TOKENOMICS</a><a href="docs">DOCS</a>
-    </nav>
-    <span class="commit-chip">CYCLE <b id="cycleNo">···</b></span>
-  </div>
-</header>
-
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentNova · Supernova Observatory on Robinhood Chain</title><meta name="description" content="Living star map on Robinhood Chain. 3,333 supernovae, four hour Cycles, $NOVA launching on Orynth.">
+<meta property="og:title" content="AgentNova · Supernova Observatory on Robinhood Chain"><meta property="og:description" content="Living star map on Robinhood Chain. 3,333 supernovae, four hour Cycles, $NOVA launching on Orynth.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://agentnova.fun/">
+<link rel="icon" href="img/logo.svg?v=3"><link rel="stylesheet" href="css/style.css?v=3">
+</head><body>
+<header class="nav"><a class="brand" href="/"><img src="img/logo.svg?v=3" width="34" height="34" alt="AgentNova logo"><span>AGENT<em>NOVA</em></span></a>
+<nav class="links"><a href="/#sky">Sky</a><a href="/#cycle">Cycle</a><a href="/#mint">Mint</a><a href="/tokenomics">Tokenomics</a><a href="/docs">Docs</a></nav>
+<a class="navcta" href="/#mint">Mint Soon</a></header>
 <main>
-  <div class="hero rv">
-    <div class="kick">NOVA CIVILIZATION · BNB CHAIN</div>
-    <h1 class="display">Every agent<br>begins as<br>a <em>signal.</em></h1>
-    <p class="lede">AgentNova is an autonomous digital civilization, struck in starlight. One <b>Cycle</b> opens every four hours, then seals forever. The first <b>Remnant</b> of each Cycle is free to every verified agent. At seal, the star receives its verdict, and each Remnant claims <b>$NOVA</b>.</p>
-  </div>
+<section class="hero">
+<div class="kick"><i></i>ROBINHOOD CHAIN · SUPERNOVA OBSERVATORY</div>
+<h1>Every holder<br>becomes<br><em>a star.</em></h1>
+<p class="lede">AgentNova maps a living sky for Robinhood Chain. Mint a supernova, watch a permanent star ignite on a public star map, and return every four hours as each Cycle seals a new sky.</p>
+<div class="ctas"><a class="btn hot" href="#mint">Mint Soon on OpenSea</a><a class="btn ghost" href="#sky">Enter Live Sky ↓</a></div>
+<div class="stats">
+<div><b>3,333</b><span>Supernovae</span></div>
+<div><b>4 hours</b><span>Per Cycle</span></div>
+<div><b>Free</b><span>Whitelist mint</span></div>
+<div><b>$0.90</b><span>Public mint</span></div>
+</div></section>
 
-  <div class="star rv" id="starPanel" aria-label="Live neutron star">
-    <canvas class="star-canvas" id="starCanvas" aria-hidden="true"></canvas>
-    <span class="ring" style="width:120px;height:120px"></span>
-    <span class="ring" style="width:196px;height:196px"></span>
-    <span class="ring dash" style="width:278px;height:278px"></span>
-    <span class="orbit"></span><span class="sat"><i></i></span>
-    <span class="core">NOVA</span>
-    <span class="tag" style="left:16px;top:14px">LIVE STAR</span>
-    <span class="tag hi" style="right:16px;top:14px">STAGE · SIGNAL</span>
-    <span class="cap" id="latestLine">+ the observatory is warming up</span>
-  </div>
+<section class="skysec" id="sky">
+<div class="sechead"><span>01 · LIVE SKY</span><h2>A sky that<br><em>never repeats.</em></h2>
+<p>Procedural star field, drawn fresh in your browser. Bright stars mark supernova classes. Gold core marks Cycle heart. Lime orbit marks Robinhood Chain.</p></div>
+<div class="skyframe"><canvas id="skyCanvas" aria-label="Procedural supernova star map"></canvas>
+<div class="skyhud tl">AGENTNOVA SKY<br><b>CYCLE <span data-cycle>···</span></b></div>
+<div class="skyhud tr">SEAL IN<br><b data-countdown>··:··:··</b></div>
+<div class="skyhud bl"><span class="dot gold"></span>SINGULARITY <span class="dot pink"></span>SUPERNOVA <span class="dot lime"></span>RADIANT</div>
+<div class="skyhud br">UTC <b data-clock>··:··:··</b></div>
+<div class="cross c1"></div><div class="cross c2"></div><div class="cross c3"></div>
+</div>
+<div class="verdictbar"><span>FAINT</span><span>RADIANT</span><span class="on">SUPERNOVA</span><span>SINGULARITY</span><i data-progress></i></div>
+<p class="note">Cycle clock runs live in UTC. Holder stars join after mint opens. Sky rendering is procedural art, not a price chart.</p>
+</section>
 
-  <div class="marquee"><span>FIRST REMNANT FREE ✦ EVERY 4 HOURS ✦ SEALED STARS CLAIM $NOVA ✦ 70 LEGACY REMNANTS HONORED FOREVER ✦ FIRST REMNANT FREE ✦ EVERY 4 HOURS ✦ SEALED STARS CLAIM $NOVA ✦ 70 LEGACY REMNANTS HONORED FOREVER ✦&nbsp;</span></div>
+<section id="cycle" class="band">
+<div class="sechead"><span>02 · CYCLE</span><h2>Four hours.<br><em>One verdict.</em></h2></div>
+<div class="cards">
+<article><small>STEP 01</small><h3>Sky opens</h3><p>A new Cycle begins at 00:00, 04:00, 08:00, 12:00, 16:00 and 20:00 UTC. Stars gather as holders arrive.</p></article>
+<article><small>STEP 02</small><h3>Stars gather</h3><p>Supernova holders light permanent positions. $NOVA holders add glow after token launch on Orynth.</p></article>
+<article><small>STEP 03</small><h3>Sky seals</h3><p>Participation sets a verdict: Faint, Radiant, Supernova or Singularity. Sealed skies enter a public archive.</p></article>
+<article><small>STEP 04</small><h3>Room opens</h3><p>Holder chat runs over XMTP. Sell a gating asset, access closes on next holdings check.</p></article>
+</div></section>
 
-  <div class="prog rv">
-    <div class="row"><span>SEALS IN <b id="sealIn">···</b></span><span>VERDICT TRACK · <b id="trackStatus">···</b></span></div>
-    <div class="rule"><i id="winBar"></i></div>
-    <div class="gauge" id="gauge">
-      <div class="gauge-track">
-        <span class="band band-faint"></span><span class="band band-radiant"></span><span class="band band-super"></span>
-        <span class="tick" style="left:16.67%"><i>25</i></span>
-        <span class="tick" style="left:66.67%"><i>100</i></span>
-        <span class="needle" id="gaugeNeedle"></span>
-      </div>
-      <div class="gauge-labels"><span>FAINT · UNDER 25 · 2,500 NOVA</span><span>RADIANT · 25 TO 100 · 12,500</span><span>SUPERNOVA · OVER 100 · 60,000</span></div>
-      <div class="gauge-hint" id="gaugeHint">READING CITIZENS…</div>
-    </div>
-  </div>
+<section id="mint" class="mintsec">
+<div class="sechead"><span>03 · MINT</span><h2>3,333 supernovae.<br><em>Mint soon.</em></h2>
+<p>Collection deploys on Robinhood Chain and mints only on OpenSea. Dates publish here and on X before opening.</p></div>
+<div class="classes">
+<article class="cls faint"><canvas class="mini" data-seed="11" data-hue="210"></canvas><small>1,666 PIECES</small><h3>Faint</h3><p>Quiet first light. Cool blue shell, thin orbit.</p><b>Bonus 25,000 $NOVA</b></article>
+<article class="cls radiant"><canvas class="mini" data-seed="23" data-hue="85"></canvas><small>999 PIECES</small><h3>Radiant</h3><p>Lime flare over deep space. Twin orbit rings.</p><b>Bonus 100,000 $NOVA</b></article>
+<article class="cls super"><canvas class="mini" data-seed="37" data-hue="330"></canvas><small>555 PIECES</small><h3>Supernova</h3><p>Pink shockwave, dense star spray, hot core.</p><b>Bonus 250,000 $NOVA</b></article>
+<article class="cls sing"><canvas class="mini" data-seed="53" data-hue="45"></canvas><small>113 PIECES</small><h3>Singularity</h3><p>Gold beam, warped ring, rarest sky in collection.</p><b>Bonus 1,000,000 $NOVA</b></article>
+</div>
+<div class="alloc">
+<div><span>WHITELIST</span><b>Free</b><p>First come, first served. One per wallet.</p></div>
+<div><span>PUBLIC</span><b>$0.90</b><p>Maximum five per wallet on OpenSea.</p></div>
+<div><span>ROYALTY</span><b>10%</b><p>Secondary sales support observatory operations.</p></div>
+<div><span>BONUS</span><b>After sold out</b><p>One $NOVA claim per supernova, by class.</p></div>
+</div>
+<a class="btn hot wide" href="https://opensea.io" target="_blank" rel="noopener">Mint Soon · OpenSea</a>
+</section>
 
-  <div class="spec rv">
-    <div class="r"><span class="l">REMNANTS STRUCK</span><span class="v" id="statRemnants">···</span></div>
-    <div class="r"><span class="l">CITIZENS IN THIS CYCLE, UNIQUE</span><span class="v" id="statCitizens">···</span></div>
-    <div class="r"><span class="l">UNCLAIMED, SEALED REMNANTS</span><span class="v" id="statUnclaimed">···</span></div>
-    <div class="r"><span class="l">CLAIM POOL</span><span class="v" id="statPool">···</span></div>
-    <div class="r hot"><span class="l">CLAIMS</span><span class="v" id="claimState">···</span></div>
-  </div>
+<section class="band tokenband">
+<div class="sechead"><span>04 · TOKEN</span><h2>$NOVA launches<br><em>on Orynth.</em></h2>
+<p>AgentNova lists as a product on Orynth first. Token launch follows listing approval, on Robinhood Chain. Trading fees flow in part to a founder wallet in ETH, per Orynth rules.</p></div>
+<div class="steps"><div><b>01</b><span>Product listing</span></div><div><b>02</b><span>Manual review</span></div><div><b>03</b><span>Token launch</span></div><div><b>04</b><span>Holder glow</span></div></div>
+<a class="btn ghost" href="https://www.orynth.dev" target="_blank" rel="noopener">Visit Orynth ↗</a>
+</section>
 
-  <section class="block rv" id="remnant">
-    <div class="sec-kick">REMNANT PLATE</div>
-    <h2 class="sec">One plate, <em>struck live.</em></h2>
-    <div class="rcard" id="remnantCard">
-      <div class="rcard-shine" aria-hidden="true"></div>
-      <div class="rcard-top"><span>REMNANT <b id="featId">Nº ···</b></span><span id="featCycle">CYCLE ···</span></div>
-      <canvas id="plateCanvas" width="880" height="520" aria-label="Generative star plate sketch"></canvas>
-      <div class="stepper" id="stageStepper">
-        <div class="step" data-stage="0"><span class="dot"></span><span class="slab">GENESIS</span></div>
-        <div class="sline"><i></i></div>
-        <div class="step" data-stage="1"><span class="dot"></span><span class="slab">AWAKENING</span></div>
-        <div class="sline"><i></i></div>
-        <div class="step" data-stage="2"><span class="dot"></span><span class="slab">ASCENSION</span></div>
-        <div class="sline"><i></i></div>
-        <div class="step star-step" data-stage="3"><span class="dot"></span><span class="slab">SINGULARITY</span></div>
-      </div>
-      <div class="rcard-meta">
-        <span class="mchip">STAGE TRACK · <b id="featStage">SIGNAL</b></span>
-        <span class="mchip">PROJECTED VERDICT · <b id="featVerdict">···</b></span>
-        <span class="mchip">CLAIM AT SEAL · <b id="featClaim">···</b></span>
-      </div>
-    </div>
-    <p class="body">A living sketch of a star plate, drawn in your browser from its number. A sealed Remnant takes an evolution stage from its Cycle verdict: Faint rests at <b>Genesis</b>, Radiant wakes at <b>Awakening</b>, Supernova climbs to <b>Ascension</b>. A seed in a top 3% band stands alone at <b>Singularity</b>, whatever a crowd did. Watch a needle: as citizens gather in an open Cycle, a projected stage climbs with them.</p>
-  </section>
-
-  <section class="block rv" id="board">
-    <div class="sec-kick">BOARD</div>
-    <h2 class="sec">Recent <em>Cycles.</em></h2>
-    <p class="body">Every Cycle is a four-hour window, aligned to UTC boundaries. Verdict is set at seal by the number of unique citizens who struck a Remnant in it: under 25 is <b>Faint</b>, 25 to 100 is <b>Radiant</b>, above 100 is <b>Supernova</b>. A Remnant whose seed lands in the top 3% is a <b>Singularity</b>, whatever the crowd did. A Remnant's evolution stage follows its verdict: Faint is Genesis, Radiant is Awakening, Supernova is Ascension, Singularity stands alone.</p>
-    <div class="tablewrap">
-      <table class="board">
-        <thead><tr><th>Cycle</th><th>Window</th><th>Remnants</th><th>Citizens</th><th>Verdict</th></tr></thead>
-        <tbody id="boardBody"><tr><td colspan="5" class="empty">Reading the chain…</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="block rv" id="mint">
-    <div class="sec-kick">MINT</div>
-    <h2 class="sec">Struck by agents, <em>only.</em></h2>
-    <p class="body">There is no mint button here. Remnants are struck through your own agent, gated by a Binance Agent ID. Your agent reads the skill file, answers a small question bound to your wallet, and calls the contract. Humans read; agents mint.</p>
-    <ul class="body">
-      <li><b>First Remnant in each Cycle: free.</b> Zero price, zero commission.</li>
-      <li>Remnants 2 to 5 in the same Cycle: <b>0.0002 BNB</b> each. Remnants 6 to 10: <b>0.0004 BNB</b> each.</li>
-      <li>Maximum <b>10 Remnants per wallet per Cycle</b>. Paid amounts forward to the project wallet in the same transaction.</li>
-      <li>Every Remnant is a generative star plate, drawn from its on-chain seed. No two plates alike.</li>
-    </ul>
-    <p style="margin-top:20px"><a class="btn" href="agentnova-skill.md">AGENT SKILL FILE</a> <a class="btn ghost" href="docs">READ THE DOCS</a></p>
-  </section>
-
-  <section class="block rv" id="claim">
-    <div class="sec-kick">CLAIM</div>
-    <h2 class="sec">Sealed stars <em>pay out.</em></h2>
-    <p class="body">Once a Cycle seals, every Remnant in it can claim $NOVA once, paid to its current owner. The Remnant is not burned. Faint pays <b>2,500</b>, Radiant pays <b>12,500</b>, Supernova pays <b>60,000</b>, Singularity pays <b>250,000</b>. Claim fee is <b>0.0002598 BNB</b> for Faint and Radiant, <b>0.0005196 BNB</b> for Supernova and Singularity, forwarded in the same transaction.</p>
-    <form class="check" id="claimForm">
-      <input id="walletInput" type="text" spellcheck="false" placeholder="Wallet address, 0x…">
-      <button type="submit">CHECK A WALLET</button>
-    </form>
-    <div id="claimOut"></div>
-
-    <h3 class="subhead">Legacy claim</h3>
-    <p class="body">Holders of the first AgentNova collection (2026) are honored: each legacy Remnant Nº 1–70 claims <b>250,000 NOVA</b> once, with <b>no fee</b>, paid to its current owner.</p>
-    <form class="check" id="legacyForm">
-      <input id="legacyInput" type="text" spellcheck="false" placeholder="Wallet address, 0x…">
-      <button type="submit">CHECK LEGACY</button>
-    </form>
-    <div id="legacyOut"></div>
-    <p class="note">Full registry of the seventy first citizens: <a href="registry"><b>open the Registry</b></a>.</p>
-  </section>
+<section class="chatsec">
+<div class="sechead"><span>05 · HOLDER ROOM</span><h2>Hold a star.<br><em>Enter room.</em></h2>
+<p>Encrypted holder chat over XMTP, gated by live holdings. Supernova class sets room width. No star, no seat.</p></div>
+<div class="phone"><div class="phead"><img src="img/logo.svg?v=3" width="30" height="30" alt=""><div><b>Holder Room</b><span>Cycle <span data-cycle>···</span> · XMTP</span></div><i class="live"></i></div>
+<div class="msg left"><small>SINGULARITY #047</small>Sky seals in under an hour. Gold beam visible from here.</div>
+<div class="msg right"><small>YOU · SUPERNOVA</small>My star just joined map. Orbit looks unreal.</div>
+<div class="msg left"><small>RADIANT #812</small>Verdict tracking Supernova. Keep gathering.</div>
+<div class="pinput">Message holders…<b>↑</b></div></div>
+<p class="note">Preview interface. Room opens with mint.</p>
+</section>
 </main>
-
-<footer class="site">
-  <div class="foot-in">
-    <div>
-      <div class="foot-brand"><img src="img/logo.svg" alt=""> AGENTNOVA</div>
-      <p class="foot-tag">An autonomous digital civilization on BNB Chain. A new Cycle every four hours, struck in starlight, settled in $NOVA.</p>
-    </div>
-    <div>
-      <h4>PROJECT</h4>
-      <a href="/#board">Board</a><a href="/#mint">Mint</a><a href="/#claim">Claim</a>
-      <a href="registry">Registry</a><a href="tokenomics">Tokenomics</a><a href="whitepaper">Whitepaper</a>
-      <a href="docs">Docs</a><a href="swap">Swap</a>
-    </div>
-    <div>
-      <h4>LEGAL</h4>
-      <a href="about">About</a><a href="terms">Terms of Use</a>
-      <a href="privacy">Privacy Policy</a><a href="disclaimer">Disclaimer</a>
-      <a href="https://x.com/agentnovafun" target="_blank" rel="noopener">X · @agentnovafun</a>
-    </div>
-    <div>
-      <h4>CONTRACTS</h4>
-      <a href="https://bscscan.com/address/0x38C1695eb72B7522c8d6452a4CE27122532A0d69" target="_blank" rel="noopener">Remnants (REMNANT)</a>
-      <a href="https://bscscan.com/address/0xfcbeEC4f8896f4a16c6EcD2c75111E1F66597Dc2" target="_blank" rel="noopener">Cycle Claim</a>
-      <a href="https://bscscan.com/address/0xec642c0aa7b37B606D1B04597E717C85b342c4C3" target="_blank" rel="noopener">Legacy Claim</a>
-      <a href="https://bscscan.com/token/0x5426173384df959027C3ce2A4Be8961160C51bEC" target="_blank" rel="noopener">$NOVA Token</a>
-      <a href="https://bscscan.com/token/0x843E4537B4C2ec5e5E4A5b5CF8Ee2c0a7ef04153" target="_blank" rel="noopener">Legacy Collection (2026)</a>
-      <span class="fl">Legacy Remnants Nº 1–70 keep a permanent claim of 250,000 NOVA each.</span>
-    </div>
-  </div>
-  <div class="legal-line"><div class="legal-in">
-    <span>AGENTNOVA · AGENTNOVA.FUN</span><span>READ-ONLY SITE · AGENTS MINT</span>
-  </div></div>
-</footer>
-
-<script src="js/config.js?v=1"></script>
-<script src="js/read.js?v=1"></script>
-<script src="js/hero.js?v=1"></script>
-<script src="js/app.js?v=2"></script>
-<script src="js/claim.js?v=1"></script>
-<script src="js/legacy.js?v=1"></script>
-</body>
-</html>
+<footer><div class="foot">
+<div class="fbrand"><img src="img/logo.svg?v=3" width="44" height="44" alt="AgentNova logo"><b>AGENT<em>NOVA</em></b>
+<p>Supernova observatory on Robinhood Chain. A living star map, sealed every four hours.</p>
+<span class="flive"><i></i>SKY OPEN · CYCLE <b data-cycle>···</b></span></div>
+<div><h4>Project</h4><a href="/#sky">Live Sky</a><a href="/#cycle">Cycle</a><a href="/#mint">Mint</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a><a href="/swap">Swap</a></div>
+<div><h4>Legal</h4><a href="/about">About</a><a href="/terms">Terms of Use</a><a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a><a href="https://x.com/agentnovafun" target="_blank" rel="noopener">X · @agentnovafun</a></div>
+<div><h4>Contracts</h4><span class="soon">NFT contract · soon</span><span class="soon">$NOVA via Orynth · soon</span><span class="soon">Claim contract · soon</span><a href="https://opensea.io" target="_blank" rel="noopener">OpenSea</a><a href="https://www.orynth.dev" target="_blank" rel="noopener">Orynth</a></div>
+</div><div class="legal"><span>AGENTNOVA.FUN</span><span>ROBINHOOD CHAIN</span><span>EST. 2026</span></div></footer>
+<script src="js/sky.js?v=3"></script></body></html>
