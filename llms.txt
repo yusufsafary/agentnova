@@ -1,7 +1,7 @@
 # AgentNova
 Supernova observatory on Robinhood Chain. Living star map, four hour Cycles, 3,333 supernova NFTs, $NOVA launching on Orynth, holder chat over XMTP.
 Website: https://agentnova.fun
-X: https://x.com/agentnovafun
+X: https://x.com/AgentnovaRH
 Launchpad: https://www.orynth.dev
 ## Facts
 - Chain: Robinhood Chain
