@@ -294,6 +294,8 @@ Sky.prototype.draw=function(t){
   ctx.beginPath();ctx.arc(cx,cy,unit*.235,-Math.PI/2,-Math.PI/2+frac*Math.PI*2);ctx.stroke();}
 };
 document.querySelectorAll("canvas[data-sky]").forEach(function(cv){new Sky(cv)});
+/* populate star card with brightest preview star, no empty card */
+skies.forEach(function(sky){var pool=sky.stars.slice().sort(function(a,b){return b.cls-a.cls||b.r-a.r});if(pool.length){sky.selected=pool[0];sky.showDetail(pool[0]);}});
 var reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
 function loop(t){
  skies.forEach(function(s){if(s.visible&&!document.hidden)s.draw(t||0)});
@@ -351,7 +353,7 @@ document.querySelectorAll("[data-checker]").forEach(function(form){
    "<div><span>Planned whitelist</span><b>$NOVA holders after launch</b><p>Whitelist will follow $NOVA holdings at Orynth launch. Token has not launched. No seat is promised here.</p></div>"+
    "<div><span>Preview star class</span><b style='color:"+c.color+"'>"+c.name+"</b><p>Deterministic simulation from wallet hash. Planned mint will assign a real class.</p></div>"+
    "<div><span>Planned bonus if minted</span><b>"+c.bonus+" $NOVA</b><p>Planned one claim per supernova after sold out and pool funding.</p></div>"+
-   "<div><span>Sky position</span><b>"+(x*360).toFixed(1)+"° / "+(y*180-90).toFixed(1)+"°</b><p>Priority score preview "+score+" / 100.</p></div>"+
+   "<div><span>Sky position</span><b>"+(x*360).toFixed(1)+"° / "+(y*180-90).toFixed(1)+"°</b><p>Glow index preview "+score+" / 100.</p></div>"+
    "</div>";
   out.classList.add("show");
   skies.forEach(function(s){s.user={x:x,y:y,color:c.color};s.offset=0;s.load();
@@ -415,7 +417,9 @@ if(arch){
  if(jump)jump.addEventListener("submit",function(ev){
   ev.preventDefault();
   var v=+jump.querySelector("input").value;
-  if(v>0&&v<cur)showCycle(v);});
+  var note=document.querySelector("[data-jump-note]");
+  if(v>0&&v<cur){if(note)note.textContent="";showCycle(v);}
+  else if(note)note.textContent="Enter a preview Cycle number from 1 to "+(cur-1)+". Current preview Cycle "+cur+" is still gathering in simulation.";});
 }
 
 /* observatory deep link: /sky?cycle=N opens archive mode */
